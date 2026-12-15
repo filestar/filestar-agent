@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "filestar@30.10.0",
+        "filestar@30.11.0",
         "mcp"
       ]
     }
